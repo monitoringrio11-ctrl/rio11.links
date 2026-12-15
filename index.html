@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>ศูนย์รวมลิงก์ติดตามและประเมินผล สชป.11</title>
+<meta name="description" content="ลิงก์แบบฟอร์มและรายงาน ปีงบประมาณ พ.ศ. 2570 ของฝ่ายติดตามและประเมินผล ส่วนแผนงาน สำนักงานชลประทานที่ 11">
+<meta property="og:title" content="ศูนย์รวมลิงก์ติดตามและประเมินผล สชป.11">
+<meta property="og:description" content="แบบฟอร์มและรายงาน ปีงบประมาณ พ.ศ. 2570 กดเปิดได้ทันที">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Thai:wght@400;600;700&family=Noto+Serif+Thai:wght@700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#F4F7F7;--tint:#E6EFF0;--ink:#12222D;--muted:#46596A;--navy:#0B2F4A;--deep:#0F4C5C;--gold:#8A6508;--tile:#fff;--chipbg:#FFF0C7;--chipink:#5E4400;--btn:#0B2F4A;--btnink:#fff;--warnbg:#FDECEA;--warnb:#B3261E;color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0B1821;--tint:#102430;--ink:#E7EFF3;--muted:#A8BAC5;--navy:#0A2438;--deep:#0E3640;--gold:#E3B94A;--tile:#17313F;--chipbg:#3B300C;--chipink:#F3DC95;--btn:#E3B94A;--btnink:#1A1405;--warnbg:#3A1A1A;--warnb:#FF8A7A;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0B1821;--tint:#102430;--ink:#E7EFF3;--muted:#A8BAC5;--navy:#0A2438;--deep:#0E3640;--gold:#E3B94A;--tile:#17313F;--chipbg:#3B300C;--chipink:#F3DC95;--btn:#E3B94A;--btnink:#1A1405;--warnbg:#3A1A1A;--warnb:#FF8A7A;color-scheme:dark}
+:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);background:var(--navy)}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-snap-type:y proximity}
+*,*::before,*::after{box-sizing:inherit}
+body{margin:0;background:var(--navy);font:400 18px/1.7 'Noto Sans Thai','Sarabun',Tahoma,sans-serif;-webkit-text-size-adjust:100%}
+.panel{--pbg:var(--bg);--pink:var(--ink);--pmuted:var(--muted);--pacc:var(--gold);--pic:var(--tile);--pchip:var(--chipbg);--pchipink:var(--chipink);--pbtn:var(--btn);--pbtnink:var(--btnink);position:relative;overflow:hidden;min-height:100vh;min-height:100svh;display:flex;align-items:center;justify-content:center;padding:4rem 2.5rem;background:var(--pbg);color:var(--pink);text-align:center;scroll-snap-align:start}
+.panel.c2{--pbg:var(--tint)}
+.panel.c3,.panel.c4{--pbg:var(--navy);--pink:#fff;--pmuted:#C9E0E8;--pacc:#E3B94A;--pic:rgba(255,255,255,.1);--pchip:rgba(255,255,255,.14);--pchipink:#fff;--pbtn:#E3B94A;--pbtnink:#1A1405}
+.panel.c4{--pbg:var(--deep)}
+.inner{position:relative;z-index:1;width:100%;max-width:34rem}
+.js .inner{opacity:0;transform:translateY(24px);transition:opacity .6s ease,transform .6s ease}
+.js .in .inner{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.js .inner{opacity:1;transform:none;transition:none}}
+.ghost{position:absolute;right:-60px;bottom:-50px;width:340px;height:340px;color:var(--pacc);opacity:.08;fill:none;stroke:currentColor;stroke-width:.8;stroke-linecap:round;stroke-linejoin:round;pointer-events:none}
+.ic{display:block;margin:0 auto 1.25rem;width:112px;height:112px;padding:28px;border-radius:50%;background:var(--pic);color:var(--pacc);fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.tag{display:block;margin:0 0 1rem;font-weight:700;font-size:1rem;color:var(--pacc)}
+h1,h2{font-family:'Noto Serif Thai','Garuda',serif;font-weight:700;margin:0 0 .75rem}
+h1{font-size:clamp(2.1rem,9vw,3.4rem);line-height:1.35}
+h2{font-size:clamp(1.6rem,6.5vw,2.4rem);line-height:1.4}
+p{margin:0 0 1rem;color:var(--pmuted);font-size:1.1rem}
+.org{font-size:1rem;line-height:1.6;color:#C9E0E8}
+.chip{display:inline-block;padding:.3rem 1rem;border-radius:999px;background:var(--pchip);color:var(--pchipink);font-weight:600;font-size:1rem;line-height:1.55}
+.btn{display:inline-block;min-height:56px;margin-top:1.5rem;padding:.85rem 2.2rem;border-radius:999px;background:var(--pbtn);color:var(--pbtnink);font-weight:700;font-size:1.15rem;line-height:1.6;text-decoration:none}
+.btn.alt{background:transparent;color:#fff;border:2px solid rgba(255,255,255,.7)}
+a:focus-visible{outline:3px solid #E3B94A;outline-offset:3px}
+.sea{position:absolute;left:0;bottom:0;width:100%;height:150px;display:block}
+.cover{padding-bottom:9rem}
+.art{position:absolute;right:6%;top:14%;width:180px;opacity:.25;fill:none;stroke:#9FD3DE;stroke-width:2;stroke-linecap:round}
+.plan{margin:1.25rem 0 0;padding:0;text-align:left}
+.plan div{padding:.9rem 0;border-bottom:1px solid rgba(255,255,255,.2)}
+.plan div:last-child{border-bottom:0}
+dt{font-weight:700;color:#fff}
+dd{margin:0;font-size:1rem;color:#C9E0E8}
+.foot{margin:2rem 0 0;font-size:.95rem;color:#C9E0E8}
+.dots{position:fixed;z-index:5;right:calc(6px + env(safe-area-inset-right,0px));top:50%;transform:translateY(-50%);display:flex;flex-direction:column;padding:6px 2px;border-radius:999px;background:rgba(11,47,74,.6)}
+.dots a{position:relative;display:block;width:22px;height:22px}
+.dots a::after{content:"";position:absolute;inset:7px;border-radius:50%;background:rgba(255,255,255,.6)}
+.dots a[aria-current]::after{inset:4px;background:#E3B94A}
+.panel.c3,.panel.c4{--warnbg:rgba(255,138,122,.16);--warnb:#FF8A7A}
+.acts{display:flex;flex-wrap:wrap;gap:0 1rem;justify-content:center}
+.grp{margin:.9rem 0 0;padding:1rem 1.1rem;border-radius:16px;background:var(--pic);text-align:left}
+.grp h3{margin:0 0 .4rem;font-size:1.1rem;line-height:1.5;color:var(--pacc)}
+.grp p{margin:0;font-size:1rem;color:var(--pink)}
+.grp ul,.tl ul{margin:.25rem 0 0;padding-left:1.15rem}
+.grp li,.tl li li{margin:.3rem 0;font-size:1rem;line-height:1.65;color:var(--pink)}
+.grp b,.warn b{color:var(--pacc)}
+.n{display:inline-grid;place-items:center;width:1.9rem;height:1.9rem;margin-right:.5rem;border-radius:50%;background:var(--pacc);color:var(--pbg);font-weight:700}
+.warn{margin:.9rem 0 0;padding:.8rem 1rem;border-radius:12px;border-left:5px solid var(--warnb);background:var(--warnbg);text-align:left;font-size:1rem;line-height:1.65;color:var(--pink)}
+.tbl{width:100%;border-collapse:collapse;font-size:.95rem;text-align:center}
+.tbl th,.tbl td{padding:.35rem .15rem}
+.tbl thead th{font-size:.8rem;line-height:1.35;font-weight:600;color:var(--pmuted)}
+.tbl tbody th{text-align:left;font-weight:600;white-space:nowrap}
+.tbl .gr th{padding-top:.9rem;font-size:1.05rem;color:var(--pacc)}
+.tbl td{font-weight:700;font-variant-numeric:tabular-nums}
+.tbl tr:not(.gr){border-bottom:1px solid rgba(128,128,128,.25)}
+.tbl caption{caption-side:bottom;padding-top:.6rem;font-size:.9rem;text-align:left;color:var(--pmuted)}
+.tl{list-style:none;margin:1rem 0 0;padding:0 0 0 1.4rem;border-left:3px solid var(--pacc);text-align:left}
+.tl>li{position:relative;margin:0 0 1.2rem;font-size:1rem;line-height:1.65;color:var(--pink)}
+.tl>li::before{content:"";position:absolute;left:calc(-1.4rem - 8.5px);top:.5rem;width:14px;height:14px;border-radius:50%;background:var(--pbg);border:3px solid var(--pacc)}
+.d{display:block;font-size:1.1rem;font-weight:700;color:var(--pacc)}
+.big{margin:.25rem 0 .25rem;font:700 clamp(2.8rem,13vw,4.2rem)/1.2 'Noto Serif Thai','Garuda',serif;color:var(--pacc)}
+.src{margin:1.25rem 0 0;font-size:.85rem;line-height:1.65;text-align:left;color:var(--pmuted)}
+@media (max-height:620px){.dots{display:none}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+<symbol id="form" viewBox="0 0 24 24"><path d="M6 3h9l4 4v14H6zM14 3v5h5M9 12h7M9 16h7"/></symbol>
+<symbol id="cal" viewBox="0 0 24 24"><path d="M4 6h16v14H4zM4 10h16M8 3v4M16 3v4M8 14h3"/></symbol>
+<symbol id="coin" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M12 6.5v11M15 9.5h-4a2 2 0 000 4h2a2 2 0 010 4H9"/></symbol>
+<symbol id="bars" viewBox="0 0 24 24"><path d="M4 20h16M7 20v-7M12 20V6M17 20v-10"/></symbol>
+<symbol id="grid" viewBox="0 0 24 24"><path d="M4 4h7v7H4zM13 4h7v4h-7zM13 10h7v10h-7zM4 13h7v7H4z"/></symbol>
+<symbol id="gate" viewBox="0 0 24 24"><path d="M3 20h18M5 20V7M19 20V7M5 10h14M5 14h14M9 10v4M15 10v4"/></symbol>
+<symbol id="wave" viewBox="0 0 24 24"><path d="M3 8c3-2 6 2 9 0s6 2 9 0M3 13c3-2 6 2 9 0s6 2 9 0M3 18c3-2 6 2 9 0s6 2 9 0"/></symbol>
+<symbol id="target" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="4.5"/><path d="M12 12h.01"/></symbol>
+<symbol id="clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M12 7v5l3 2"/></symbol>
+<symbol id="alert" viewBox="0 0 24 24"><path d="M12 3l9.5 17h-19zM12 10v4.5M12 17.5h.01"/></symbol>
+<symbol id="shield" viewBox="0 0 24 24"><path d="M12 3l7 3v6c0 4.5-3 7.5-7 9-4-1.5-7-4.5-7-9V6zM9 12l2 2 4-4"/></symbol>
+</svg>
+
+<nav class="dots" aria-label="เลือกหัวข้อ">
+<a href="#p0" aria-label="หน้าปก"></a><a href="#p1" aria-label="เป้าหมายการเบิกจ่ายปี 2570"></a><a href="#p2" aria-label="กำหนดเวลาที่ต้องปฏิบัติ"></a><a href="#p3" aria-label="งบประมาณ 2570 ก่อหนี้และเบิกจ่าย"></a><a href="#p4" aria-label="เงินกันไว้เบิกเหลื่อมปี 2569"></a><a href="#p5" aria-label="เร่งก่อหนี้รายจ่ายลงทุน"></a><a href="#p6" aria-label="แจ้งคืนและขอรับงบเหลือจ่าย"></a><a href="#p7" aria-label="สรุปงานปีเดียว 70 และกันเหลื่อม 69 ที่ต้องเร่งรัด"></a><a href="#p8" aria-label="กราฟเงินโอนจัดสรร"></a><a href="#p9" aria-label="ภาพรวมผลการเบิกจ่าย"></a><a href="#p10" aria-label="รายงานการจัดซื้อจัดจ้าง"></a><a href="#p11" aria-label="รายงานผลการปฏิบัติงาน"></a><a href="#p12" aria-label="บันทึกผลการจัดซื้อจัดจ้าง"></a><a href="#p13" aria-label="รายงานงานกันเงินเหลื่อมปี"></a><a href="#p14" aria-label="แผนการเบิกจ่าย"></a><a href="#p15" aria-label="สรุปกำหนดส่ง"></a>
+</nav>
+
+<section class="panel c3 cover" id="p0">
+  <svg class="art" viewBox="0 0 200 120" aria-hidden="true"><path d="M20 110V30M180 110V30M20 40h160M20 62h160M20 84h160M60 40v44M100 40v44M140 40v44M0 112h200"/></svg>
+  <div class="inner">
+    <p class="org">ฝ่ายติดตามและประเมินผล ส่วนแผนงาน<br>สำนักงานชลประทานที่ 11</p>
+    <h1>ศูนย์รวมลิงก์ติดตามและประเมินผล</h1>
+    <p>ปีงบประมาณ พ.ศ. 2570<br>เลื่อนหน้าจอลง หรือกดปุ่มด้านล่างเพื่อเริ่มดูหัวข้อ</p>
+    <div class="acts"><a class="btn" href="#p1" data-go="p1">เริ่มดูหัวข้อ</a><a class="btn alt" href="#p7" data-go="p7">ลิงก์รายงานและแบบฟอร์ม</a></div>
+  </div>
+  <svg class="sea" viewBox="0 0 720 150" preserveAspectRatio="none" aria-hidden="true"><path fill="rgba(92,195,209,.18)" d="M0 60c80-40 160 40 240 0s160-40 240 0 160 40 240 0v90H0z"/><path fill="rgba(92,195,209,.28)" d="M0 92c80-36 160 36 240 0s160-36 240 0 160 36 240 0v58H0z"/><path fill="rgba(92,195,209,.4)" d="M0 122c80-28 160 28 240 0s160-28 240 0 160 28 240 0v28H0z"/></svg>
+</section>
+<section class="panel c1" id="p1">
+  <svg class="ghost" aria-hidden="true"><use href="#target"/></svg>
+  <div class="inner">
+    <span class="tag">ข้อกำหนดสำคัญ</span>
+    <svg class="ic" aria-hidden="true"><use href="#target"/></svg>
+    <h2>เป้าหมายการเบิกจ่ายและใช้จ่าย ปี 2570</h2>
+    <div class="grp"><table class="tbl"><caption>หน่วย: ร้อยละ (เป้าหมาย ณ สิ้นแต่ละไตรมาส)</caption><thead><tr><th></th><th>รวมทั้งปี</th><th>ไตรมาส 1</th><th>ไตรมาส 2</th><th>ไตรมาส 3</th><th>ไตรมาส 4</th></tr></thead><tbody><tr class="gr"><th colspan="6">ภาพรวม</th></tr><tr><th scope="row">ใช้จ่าย</th><td>100</td><td>43</td><td>63</td><td>84</td><td>100</td></tr><tr><th scope="row">เบิกจ่าย</th><td>93</td><td>39</td><td>58</td><td>80</td><td>93</td></tr><tr class="gr"><th colspan="6">รายจ่ายประจำ</th></tr><tr><th scope="row">ใช้จ่าย</th><td>100</td><td>41</td><td>62</td><td>85</td><td>100</td></tr><tr><th scope="row">เบิกจ่าย</th><td>98</td><td>41</td><td>62</td><td>85</td><td>98</td></tr><tr class="gr"><th colspan="6">รายจ่ายลงทุน</th></tr><tr><th scope="row">ใช้จ่าย</th><td>100</td><td>50</td><td>65</td><td>80</td><td>100</td></tr><tr><th scope="row">เบิกจ่าย</th><td>75</td><td>30</td><td>45</td><td>60</td><td>75</td></tr></tbody></table></div>
+  </div>
+</section>
+<section class="panel c2" id="p2">
+  <svg class="ghost" aria-hidden="true"><use href="#clock"/></svg>
+  <div class="inner">
+    <span class="tag">ข้อกำหนดสำคัญ</span>
+    <svg class="ic" aria-hidden="true"><use href="#clock"/></svg>
+    <h2>กำหนดเวลาที่ต้องปฏิบัติ</h2>
+    <ol class="tl">
+      <li><b class="d">4 ธ.ค. 2569</b>เงินกันเหลื่อมปี 2569: แจ้งคืนกองแผนงาน สำหรับรายการที่หมดความจำเป็น ยกเลิก ไม่สามารถเบิกจ่ายได้ หรือเบิกจ่ายไม่ทันกำหนด</li>
+      <li><b class="d">9 ธ.ค. 2569</b>งบประมาณ 2570: แจ้งคืนกองแผนงาน สำหรับรายการงานที่หมดความจำเป็นหรือยกเลิก</li>
+      <li><b class="d">31 ธ.ค. 2569</b><ul>
+        <li>เงินกันเหลื่อมปี 2569: ก่อหนี้ผูกพันและจัดทำ PO ในระบบ New GFMIS Thai ให้แล้วเสร็จ และเร่งรัดการเบิกจ่าย</li>
+        <li>งบ 2570 งานปีเดียว: ก่อหนี้ผูกพันให้แล้วเสร็จ วงเงินไม่เกิน 10 ล้านบาท เบิกจ่ายให้แล้วเสร็จ วงเงินเกิน 10 ล้านบาท เบิกจ่าย (Front Load) ไม่น้อยกว่าร้อยละ 30</li>
+        <li>รายจ่ายลงทุน โครงการวงเงินไม่เกิน 10 ล้านบาท: เร่งก่อหนี้และเบิกจ่ายภายในไตรมาส 1 (ธ.ค. 69)</li></ul></li>
+      <li><b class="d">ไตรมาส 2</b><ul>
+        <li>งานผูกพันเดิม: เบิกจ่ายไม่น้อยกว่าร้อยละ 60</li>
+        <li>เงินกันเหลื่อมปี 2569 และรายจ่ายลงทุน 2570: เร่งก่อหนี้ภายในไตรมาส 2</li></ul></li>
+      <li><b class="d">31 มี.ค. 2570</b><ul>
+        <li>งานผูกพันใหม่: ก่อหนี้ผูกพันให้แล้วเสร็จและเริ่มเบิกจ่าย (Front Load)</li>
+        <li>เงินกันเหลื่อมปี 2569: ดำเนินการให้แล้วเสร็จทุกรายการ</li></ul></li>
+      <li><b class="d">สิ้นปีงบประมาณ 2570</b>งานปีเดียว วงเงินเกิน 10 ล้านบาท: ดำเนินการให้แล้วเสร็จทุกรายการ</li>
+    </ol>
+  </div>
+</section>
+<section class="panel c1" id="p3">
+  <svg class="ghost" aria-hidden="true"><use href="#form"/></svg>
+  <div class="inner">
+    <span class="tag">ข้อกำหนดสำคัญ</span>
+    <svg class="ic" aria-hidden="true"><use href="#form"/></svg>
+    <h2>งบประมาณ 2570: ก่อหนี้และเบิกจ่าย</h2>
+    <div class="grp"><h3>งานปีเดียว</h3><ul>
+      <li>ก่อหนี้ผูกพันให้แล้วเสร็จภายใน <b>31 ธ.ค. 2569</b></li>
+      <li><b>วงเงินไม่เกิน 10 ล้านบาท:</b> เร่งรัดเบิกจ่ายให้แล้วเสร็จภายใน 31 ธ.ค. 2569</li>
+      <li><b>วงเงินเกิน 10 ล้านบาท:</b> เร่งรัดเบิกจ่าย (Front Load) ไม่น้อยกว่าร้อยละ 30 ภายใน 31 ธ.ค. 2569 และดำเนินการให้แล้วเสร็จทุกรายการภายในสิ้นปีงบประมาณ</li></ul></div>
+    <div class="grp"><h3>งานผูกพันข้ามปี</h3><ul>
+      <li><b>งานผูกพันเดิม:</b> เร่งรัดเบิกจ่ายไม่น้อยกว่าร้อยละ 60 ภายในไตรมาส 2 และดำเนินการให้เร็วกว่าแผนที่กำหนด</li>
+      <li><b>งานผูกพันใหม่:</b> เร่งรัดก่อหนี้ผูกพันให้แล้วเสร็จและเริ่มเบิกจ่าย (Front Load) ภายใน 31 มี.ค. 2570</li></ul></div>
+    <div class="warn">เร่งดำเนินการให้เร็วกว่าแผนที่กำหนด และต้องดำเนินการให้แล้วเสร็จภายในปีงบประมาณ 2570 โดยในปีงบประมาณ 2570 <b>กรมไม่อนุมัติให้เสนอกันงบประมาณไว้เบิกเหลื่อมปี</b></div>
+    <div class="warn">หากก่อหนี้ผูกพันไม่ทัน <b>31 มี.ค. 2570</b> สำนักงบประมาณจะนำรายการดังกล่าวไปจัดทำร่าง พ.ร.บ. โอนงบประมาณรายจ่าย พ.ศ. ....</div>
+  </div>
+</section>
+<section class="panel c2" id="p4">
+  <svg class="ghost" aria-hidden="true"><use href="#coin"/></svg>
+  <div class="inner">
+    <span class="tag">ข้อกำหนดสำคัญ</span>
+    <svg class="ic" aria-hidden="true"><use href="#coin"/></svg>
+    <h2>เงินกันไว้เบิกเหลื่อมปี 2569</h2>
+    <div class="grp"><h3><span class="n">1</span>ก่อหนี้ผูกพันและจัดทำ PO</h3><p>เร่งรัดก่อหนี้ผูกพันรายการเงินกันที่อยู่ระหว่างจัดซื้อจัดจ้างและเอกสารสำรองเงินประเภท CX ต้องจัดทำ PO ในระบบ New GFMIS Thai ให้แล้วเสร็จภายในวันที่ <b>31 ธ.ค. 2569</b></p></div>
+    <div class="warn">หากก่อหนี้ผูกพันไม่ทันภายในวันที่ 31 ธ.ค. 2569 <b>กระทรวงการคลังจะพิจารณาไม่อนุมัติขยายเวลาเบิกจ่ายงบประมาณ</b></div>
+    <div class="grp"><h3><span class="n">2</span>เร่งรัดการเบิกจ่าย</h3><p>เร่งรัดการเบิกจ่ายงบประมาณเงินกันไว้เบิกเหลื่อมปี ภายในวันที่ <b>31 ธ.ค. 2569</b> และดำเนินการให้แล้วเสร็จทุกรายการภายในวันที่ <b>31 มี.ค. 2570</b></p></div>
+    <div class="grp"><h3><span class="n">3</span>ตรวจสอบและแจ้งคืนเงินจัดสรร</h3><p>ตรวจสอบรายการงานที่หมดความจำเป็น ยกเลิก ไม่สามารถเบิกจ่ายได้ทุกกรณี หรือเบิกจ่ายไม่ทันภายในกำหนด ให้แจ้งคืนกองแผนงานภายในวันที่ <b>4 ธ.ค. 2569</b> เพื่อจะได้ทำความตกลงกับสำนักงบประมาณในการพิจารณาโอนเงินจัดสรรไปชำระหนี้ตามกฎหมายและใช้จ่ายในรายการที่จำเป็นเร่งด่วนต่อไป</p></div>
+  </div>
+</section>
+<section class="panel c3" id="p5">
+  <svg class="ghost" aria-hidden="true"><use href="#alert"/></svg>
+  <div class="inner">
+    <span class="tag">ย้ำจากกรมบัญชีกลาง</span>
+    <svg class="ic" aria-hidden="true"><use href="#alert"/></svg>
+    <h2>เร่งก่อหนี้และเบิกจ่ายรายจ่ายลงทุน</h2>
+    <p>โครงการวงเงินไม่เกิน 10 ล้านบาท เพื่ออัดฉีดเม็ดเงินกว่า</p>
+    <div class="big">158,693</div>
+    <p>ล้านบาท ภายในไตรมาส 1 (ธ.ค. 69)</p>
+    <p>เงินกันไว้เบิกเหลื่อมปี 69 และงบประมาณรายจ่ายลงทุน ปี 70 ให้เร่งก่อหนี้ภายในไตรมาส 2 หากไม่ทัน:</p>
+    <div class="warn"><b>เงินกันไว้เบิกเหลื่อมปี 69:</b> ขยายเวลาเบิกจ่ายไม่ได้</div>
+    <div class="warn"><b>รายจ่ายลงทุน ปี 70:</b> นำไปจัดทำร่าง พ.ร.บ. โอนงบประมาณรายจ่าย</div>
+    <p class="src">ที่มา: กรมบัญชีกลาง</p>
+  </div>
+</section>
+<section class="panel c4" id="p6">
+  <svg class="ghost" aria-hidden="true"><use href="#shield"/></svg>
+  <div class="inner">
+    <span class="tag">ข้อกำหนดสำคัญ</span>
+    <svg class="ic" aria-hidden="true"><use href="#shield"/></svg>
+    <h2>แจ้งคืนรายการและขอรับงบเหลือจ่าย (งบ 2570)</h2>
+    <div class="grp"><h3>ตรวจสอบและแจ้งคืนรายการ</h3><p>ตรวจสอบรายการงานที่หมดความจำเป็นหรือยกเลิก แจ้งคืนกองแผนงานภายในวันที่ <b>9 ธ.ค. 2569</b> เพื่อจะได้โอนเงินจัดสรรไปชำระหนี้ตามกฎหมายและดำเนินการรายการใช้จ่ายในรายการจำเป็นเร่งด่วนต่อไป</p></div>
+    <div class="grp"><h3>ขอรับการสนับสนุนงบเหลือจ่าย</h3><ul>
+      <li>ชำระหนี้ตามกฎหมาย</li>
+      <li>งานพระราชดำริ งานนโยบาย หรืองานจำเป็นเร่งด่วน เป็นต้น</li></ul>
+      <p style="margin-top:.6rem"><b>จัดส่งเอกสารมายังกองแผนงาน:</b></p><ul>
+      <li>เอกสารประมาณการ ชป. 325 พร้อมรายการคำนวณ</li>
+      <li>แผนการปฏิบัติงาน แผนการใช้จ่ายงบประมาณ เหตุผลความจำเป็น</li></ul></div>
+    <div class="warn">ขอให้ทุกหน่วยงานปฏิบัติตามกฎหมาย ระเบียบ ข้อบังคับ มติคณะรัฐมนตรี หรือหนังสือเวียนที่เกี่ยวข้อง ตลอดจนมาตรฐานของทางราชการให้ถูกต้องครบถ้วนในทุกขั้นตอน โดยคำนึงถึงประโยชน์สูงสุดของทางราชการเป็นสำคัญ</div>
+    <p class="src">อ้างอิง: บันทึกกองแผนงาน ที่ กผง 04/6632/2569 ลว. 26 พ.ย. 69, ด่วนที่สุด ที่ กผง 06/509/2569 ลว. 27 พ.ย. 69 และ ที่ กผง 06/507/2569 ลว. 23 พ.ย. 69 · หนังสือกรมบัญชีกลาง ด่วนที่สุด ที่ กค 0412.4/ว764 ลว. 2 ต.ค. 69 และ ที่ กค 0412.4/ว942 ลว. 23 พ.ย. 69 · หนังสือสำนักงบประมาณ ที่ นร 0702/ว29 ลว. 20 พ.ย. 69</p>
+  </div>
+</section>
+<section class="panel c3" id="p7">
+  <svg class="ghost" aria-hidden="true"><use href="#alert"/></svg>
+  <div class="inner">
+    <span class="tag">รายงานและแดชบอร์ด</span>
+    <svg class="ic" aria-hidden="true"><use href="#alert"/></svg>
+    <h2>สรุปงานปีเดียว 70 และกันเหลื่อม 69 ที่ต้องเร่งรัดตามข้อกำหนด</h2>
+    <p>รายการงานปีเดียว 70 (เบิกจ่าย 0%) และงานกันเหลื่อม 69 (เบิกจ่ายต่ำกว่า 50%) แยกรายหน่วยงาน</p>
+    <a class="btn" href="https://monitoringrio11-ctrl.github.io/DashAllRio11/project_2570.html?v=2.1.0" target="_blank" rel="noopener">ดูรายงาน</a>
+  </div>
+</section>
+<section class="panel c4" id="p8">
+  <svg class="ghost" aria-hidden="true"><use href="#bars"/></svg>
+  <div class="inner">
+    <span class="tag">รายงานและแดชบอร์ด</span>
+    <svg class="ic" aria-hidden="true"><use href="#bars"/></svg>
+    <h2>กราฟเงินโอนจัดสรรและผลการเบิกจ่าย</h2>
+    <p>สรุปประจำสัปดาห์</p>
+    <a class="btn" href="https://monitoringrio11-ctrl.github.io/monday.graph.rio11/" target="_blank" rel="noopener">ดูกราฟ</a>
+  </div>
+</section>
+<section class="panel c3" id="p9">
+  <svg class="ghost" aria-hidden="true"><use href="#grid"/></svg>
+  <div class="inner">
+    <span class="tag">รายงานและแดชบอร์ด</span>
+    <svg class="ic" aria-hidden="true"><use href="#grid"/></svg>
+    <h2>ภาพรวมผลการเบิกจ่าย สชป.11</h2>
+    <p>ประจำปีงบประมาณ พ.ศ. 2570 จากระบบ Cen-Project</p>
+    <a class="btn" href="https://monitoringrio11-ctrl.github.io/main_dashboard/" target="_blank" rel="noopener">ดูรายงาน</a>
+  </div>
+</section>
+<section class="panel c4" id="p10">
+  <svg class="ghost" aria-hidden="true"><use href="#gate"/></svg>
+  <div class="inner">
+    <span class="tag">รายงานและแดชบอร์ด</span>
+    <svg class="ic" aria-hidden="true"><use href="#gate"/></svg>
+    <h2>รายงานการจัดซื้อจัดจ้าง งบลงทุน พ.ร.บ.70</h2>
+    <p>ข้อมูลจากระบบ PMS</p>
+    <a class="btn" href="https://monitoringrio11-ctrl.github.io/Report-Procurement-RIO11/" target="_blank" rel="noopener">ดูรายงาน</a>
+  </div>
+</section>
+<section class="panel c3" id="p11">
+  <svg class="ghost" aria-hidden="true"><use href="#wave"/></svg>
+  <div class="inner">
+    <span class="tag">รายงานและแดชบอร์ด</span>
+    <svg class="ic" aria-hidden="true"><use href="#wave"/></svg>
+    <h2>รายงานผลการปฏิบัติงาน ปี 2570</h2>
+    <p>แผน-ผลการปฏิบัติงาน กำจัดวัชพืช ขุดลอกคลอง และจ้างแรงงาน จากระบบ Cen-ProjectII</p>
+    <a class="btn" href="https://monitoringrio11-ctrl.github.io/outcome-rio11/" target="_blank" rel="noopener">ดูรายงาน</a>
+  </div>
+</section>
+<section class="panel c1" id="p12">
+  <svg class="ghost" aria-hidden="true"><use href="#form"/></svg>
+  <div class="inner">
+    <span class="tag">ส่งข้อมูลตามกำหนด</span>
+    <svg class="ic" aria-hidden="true"><use href="#form"/></svg>
+    <h2>บันทึกผลการจัดซื้อจัดจ้าง</h2>
+    <p>แบบฟอร์มบันทึกผลการจัดซื้อจัดจ้าง งบประมาณรายจ่ายประจำปี พ.ศ. 2570</p>
+    <span class="chip">ส่งทุกวันจันทร์ จนกว่าจะแล้วเสร็จ</span><br>
+    <a class="btn" href="https://script.google.com/macros/s/AKfycbzfFnh2hC8sjkGcb7yqbkfwDlJoL6I7mYd88YyIXn3uTJHikIRQJY7Pvj_cMw0bGmyQ/exec" target="_blank" rel="noopener">เปิดแบบฟอร์ม</a>
+  </div>
+</section>
+<section class="panel c2" id="p13">
+  <svg class="ghost" aria-hidden="true"><use href="#cal"/></svg>
+  <div class="inner">
+    <span class="tag">ส่งข้อมูลตามกำหนด</span>
+    <svg class="ic" aria-hidden="true"><use href="#cal"/></svg>
+    <h2>รายงานงานกันเงินเหลื่อมปี ทุก 15 วัน</h2>
+    <p>สำหรับหน่วยงานที่กันเงินไว้เบิกเหลื่อมปี วงเงินตั้งแต่ 10 ล้านบาท เลือกเมนู “ติดตามทุก 15 วัน (15day-followup)” แล้วกรอกให้ครบทุกช่อง</p>
+    <span class="chip">ส่งทุกวันที่ 1 และ 16 ของเดือน เริ่ม 1 ธ.ค. 2569 จนเบิกจ่าย 100%</span><br>
+    <a class="btn" href="https://www.canvaqr.com/RGYdWc9mOj" target="_blank" rel="noopener">เปิดแบบรายงาน</a>
+  </div>
+</section>
+<section class="panel c1" id="p14">
+  <svg class="ghost" aria-hidden="true"><use href="#coin"/></svg>
+  <div class="inner">
+    <span class="tag">ส่งข้อมูลตามกำหนด</span>
+    <svg class="ic" aria-hidden="true"><use href="#coin"/></svg>
+    <h2>แผนการเบิกจ่าย (Cash Flow)</h2>
+    <p>กรอกแผนการเบิกจ่าย เพื่อเทียบกับผลการเบิกจ่ายจริง</p>
+    <span class="chip">ส่งภายในวันที่ 25 ของทุกเดือน</span><br>
+    <a class="btn" href="https://monitoringrio11-ctrl.github.io/cashflow.planning/" target="_blank" rel="noopener">เปิดแบบกรอกข้อมูล</a>
+  </div>
+</section>
+<section class="panel c3" id="p15">
+  <div class="inner">
+    <h2>จำง่ายๆ ว่าส่งเมื่อไร</h2>
+    <dl class="plan">
+      <div><dt>ทุกวันจันทร์</dt><dd>บันทึกผลการจัดซื้อจัดจ้าง</dd></div>
+      <div><dt>วันที่ 1 และ 16 ของเดือน</dt><dd>รายงานงานกันเงินเหลื่อมปี</dd></div>
+      <div><dt>ภายในวันที่ 25 ของทุกเดือน</dt><dd>แผนการเบิกจ่าย</dd></div>
+    </dl>
+    <a class="btn alt" href="#p0" data-go="p0">กลับขึ้นไปด้านบน</a>
+    <p class="foot">ฝ่ายติดตามและประเมินผล ส่วนแผนงาน<br>สำนักงานชลประทานที่ 11</p>
+  </div>
+</section>
+
+<script>
+(function(){
+  var ps=[].slice.call(document.querySelectorAll('.panel')),ds=[].slice.call(document.querySelectorAll('.dots a'));
+  var calm=window.matchMedia&&matchMedia('(prefers-reduced-motion:reduce)').matches;
+  function go(id,e){var el=document.getElementById(id);if(!el)return;if(e)e.preventDefault();el.scrollIntoView({behavior:calm?'auto':'smooth'});}
+  ds.forEach(function(d,i){d.addEventListener('click',function(e){go('p'+i,e);});});
+  [].forEach.call(document.querySelectorAll('[data-go]'),function(b){b.addEventListener('click',function(e){go(b.getAttribute('data-go'),e);});});
+  if(!('IntersectionObserver' in window)){ps.forEach(function(p){p.classList.add('in');});return;}
+  document.documentElement.classList.add('js');
+  var io=new IntersectionObserver(function(es){es.forEach(function(en){
+    if(!en.isIntersecting)return;
+    var i=ps.indexOf(en.target);en.target.classList.add('in');
+    ds.forEach(function(d,j){if(j===i)d.setAttribute('aria-current','true');else d.removeAttribute('aria-current');});
+  });},{threshold:.35});
+  ps.forEach(function(p){io.observe(p);});
+})();
+</script>
+</body>
+</html>
